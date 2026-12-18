@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
   "version": "1.0.0",
   "id": "Charc0al.SlowPoisons",
-  "name": "Slow Poison",
+  "name": "Slow Poisons",
   "description": "Delays the effects of various poisons on NPCs. Can select which types of poison this applies to.",
   "authors": [
     "Charc0al"
